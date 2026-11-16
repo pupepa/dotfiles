@@ -18,16 +18,6 @@ vim.lsp.config("tailwindcss-language-server", {
 })
 vim.lsp.enable("tailwindcss-language-server")
 
-vim.lsp.config("denols", {
-  cmd = { "deno", "lsp" },
-  root_markers = {
-    "deno.json",
-    "deno.jsonc",
-    "deps.ts",
-  },
-  workspace_required = true,
-})
-
 vim.lsp.config("lua-language-server", {
   cmd = { "lua-language-server" },
   filetypes = { "lua" },
@@ -158,7 +148,6 @@ vim.lsp.config("tsgo", {
 
 vim.lsp.enable({
   "sourcekit",
-  "denols",
   "lua-language-server",
   "bash-language-server",
   "dockerfile-language-server",

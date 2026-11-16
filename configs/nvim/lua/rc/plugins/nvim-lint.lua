@@ -18,8 +18,6 @@ return {
           "package.json",
           "pyproject.toml",
           "Cargo.toml",
-          "deno.json",
-          "deno.jsonc",
           ".git",
         },
       }
@@ -68,7 +66,6 @@ return {
         bash = { "shellcheck" },
         zsh = { "shellcheck" },
         python = { "ruff" },
-        deno = { "deno" },
         -- ruby = { "rubocop" },
         -- markdown = { "textlint" },
         -- review = { "textlint" },
