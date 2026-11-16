@@ -83,7 +83,7 @@ return {
   {
     "folke/flash.nvim",
     dependencies = {
-      -- Pure Lua migemo engine for LuaJIT (辞書同梱。DenoやMigemoの外部コマンドが不要)
+      -- Pure Lua migemo engine for LuaJIT — romaji to regex converter for Japanese text search (ported from jsmigemo)
       -- https://github.com/delphinus/luamigemo
       { "delphinus/luamigemo", version = "*" },
     },
