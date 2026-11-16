@@ -82,8 +82,7 @@ return require("lazy").setup({
     -----------------------------------------------------------------------------------------
     -- Moving Cursor
     -----------------------------------------------------------------------------------------
-    { import = "rc.plugins.fuzzy-motion" },
-    { import = "rc.plugins.kensaku" },
+    { import = "rc.plugins.flash" },
     { import = "rc.plugins.copilot" },
     { import = "rc.plugins.nvim-insx" },
 

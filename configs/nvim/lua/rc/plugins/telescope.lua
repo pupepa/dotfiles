@@ -84,16 +84,6 @@ return {
       },
       { "<Space>m", "<Cmd>Telescope memo list<CR>", desc = "Memo list" },
       {
-        -- kensaku拡張は kensaku.vim → denops.vim (Deno) を引き連れてくるため、
-        -- `config` の一括 `load_extension` には含めず押下時にロードする
-        "<Space>e",
-        function()
-          require("telescope").load_extension("kensaku")
-          vim.cmd("Telescope kensaku")
-        end,
-        desc = "Telescope kensaku",
-      },
-      {
         "<Space>d",
         function()
           local ok, local_config = pcall(require, "rc.local")
@@ -246,14 +236,6 @@ return {
   {
     "neanias/telescope-lines.nvim",
     lazy = true,
-  },
-
-  -- kensaku.vim + Telescope live grep
-  -- https://github.com/Allianaab2m/telescope-kensaku.nvim
-  {
-    "Allianaab2m/telescope-kensaku.nvim",
-    lazy = true,
-    dependencies = { "lambdalisue/kensaku.vim" },
   },
 
   -- https://github.com/delphinus/telescope-memo.nvim
