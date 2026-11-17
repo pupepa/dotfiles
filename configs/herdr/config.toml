@@ -174,6 +174,16 @@ pane_gaps = false
 show_agent_labels_on_pane_borders = true
 agent_panel_sort = "spaces"
 
+# spaces欄のワークスペースに「1. dotfiles」のようにswitch_workspaceの番号付きで表示する
+# $titleはplugins/workspace-numberが出力するため、以下のコマンドで導入する
+#
+# 独自トークンは選択中でも太字にならないため、色は未選択行のラベル (subtext0) に合わせる
+[ui.sidebar.spaces]
+rows = [
+  ["state_icon", { token = "$title", fg = "#bfc1c9" }],
+  ["branch", "git_status"],
+]
+
 [ui.toast]
 delay_seconds = 1
 delivery = "herdr"

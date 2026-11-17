@@ -1,0 +1,40 @@
+# サイドバーのspaces欄にswitch_workspaceの番号 (1..9) を表示するためのプラグイン
+#
+# 各ワークスペースへ「1. dotfiles」のような番号付きの名前を$titleトークンとして出力する
+#
+id = "workspace-number"
+name = "Workspace Number"
+version = "0.1.0"
+min_herdr_version = "0.9.5"
+description = "Report numbered workspace names as the $title space token"
+platforms = ["macos", "linux"]
+
+[[startup]]
+command = ["zsh", "update.zsh"]
+
+[[actions]]
+id = "update"
+title = "Update workspace numbers"
+contexts = ["workspace"]
+command = ["zsh", "update.zsh"]
+
+# ワークスペースの並びや名前が変わるイベントで報告し直す
+[[events]]
+on = "workspace.created"
+command = ["zsh", "update.zsh"]
+
+[[events]]
+on = "workspace.renamed"
+command = ["zsh", "update.zsh"]
+
+[[events]]
+on = "workspace.closed"
+command = ["zsh", "update.zsh"]
+
+[[events]]
+on = "workspace.moved"
+command = ["zsh", "update.zsh"]
+
+[[events]]
+on = "workspace.reordered"
+command = ["zsh", "update.zsh"]
