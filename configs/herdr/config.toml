@@ -119,17 +119,21 @@ auto_switch = false
 
 # Houston (Astro) ベースのカラーパレット
 #
-# サイドバーの各ロールの用途 (実際に描画させて確認した結果):
-#   surface_dim … 選択中のワークスペース行・エージェント行の背景、区切り線と枠線
-#   surface0    … prefix / ナビゲートモード中の選択行の背景
+# サイドバーの各ロールの用途 (Herdr 0.9.5のソースで確認した結果):
+#   active_row_bg … 選択中のワークスペース行・エージェント行の背景
+#   selection_bg  … ナビゲートモード中のカーソル行の背景
+#   surface_dim … 区切り線と枠線
 #   text        … 選択行のラベル / subtext0 … 未選択行のラベル
 #   overlay0    … セクション見出し (spaces / agents / new / menu) とエージェント名
 #   overlay1    … タブバーの「+」 / panel_bg … タブバーの背景
 #   accent      … アクティブなタブの背景、prefix / ナビゲートモード中の枠線
 #   green / yellow / red … エージェントの状態アイコン (idle / working / blocked)
 [theme.custom]
-# 背景。surface_dim は WezTerm の背景 (#17191e) と同色にすると選択行が消えるため
-# 一段明るい bg_float を割り当てる。surface0 はさらに明るくして操作中の選択行を強調する
+# 背景。active_row_bgを指定しないとベーステーマ (catppuccin) の#1e1e2eになり、
+# WezTermの背景 (#17191e) とほぼ同色で選択行が目立たないため、一段明るいbg_floatを割り当てる。
+# selection_bgはさらに明るくして、ナビゲートモード中のカーソル行を選択行と区別する
+active_row_bg = "#343841" # Houston: bg_float
+selection_bg = "#545864"  # Houston: fg_subtle
 surface_dim = "#343841" # Houston: bg_float
 panel_bg = "#23262d"    # Houston: bg_panel
 surface0 = "#545864"    # Houston: fg_subtle
