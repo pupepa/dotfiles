@@ -82,7 +82,17 @@ return {
         end,
         desc = "Files changed in last commit",
       },
-      { "<Space>m", "<Cmd>Telescope memo list<CR>", desc = "Memo list" },
+      {
+        "<Space>m",
+        function()
+          require("telescope.builtin").find_files({
+            prompt_title = "Memo list",
+            cwd = vim.fn.expand("~/Documents/memolist/"),
+            find_command = { "rg", "--files", "--color", "never", "--glob", "*.md", "--sortr", "path" },
+          })
+        end,
+        desc = "Memo list",
+      },
       {
         "<Space>d",
         function()
@@ -220,7 +230,6 @@ return {
       require("telescope").load_extension("fzf")
       require("telescope").load_extension("ui-select")
       require("telescope").load_extension("egrepify")
-      require("telescope").load_extension("memo")
     end,
   },
 
@@ -235,12 +244,6 @@ return {
   -- https://github.com/neanias/telescope-lines.nvim
   {
     "neanias/telescope-lines.nvim",
-    lazy = true,
-  },
-
-  -- https://github.com/delphinus/telescope-memo.nvim
-  {
-    "delphinus/telescope-memo.nvim",
     lazy = true,
   },
 
