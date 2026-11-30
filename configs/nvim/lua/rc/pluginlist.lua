@@ -118,6 +118,7 @@ return require("lazy").setup({
     { import = "rc.plugins.wezterm-types" },
     { import = "rc.plugins.daily-notes" },
     { import = "rc.plugins.gitlinker" },
+    { import = "rc.plugins.review" },
   },
 }, {
   rocks = {
