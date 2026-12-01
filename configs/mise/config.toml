@@ -50,6 +50,7 @@ xcodes = "latest"
 yt-dlp = "latest"
 pnpm = "latest"
 yq = "latest"
+"github:trasta298/keifu" = "latest"
 
 [bootstrap.packages]
 "brew:ack" = "latest"
