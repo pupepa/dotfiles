@@ -4,9 +4,23 @@ return {
   {
     "mrjones2014/smart-splits.nvim",
     event = "VeryLazy",
-    tag = "v2.1.1-final",
+    version = '^3.0.0',
     opts = {
-      at_edge = "stop",
+      move = {
+        at_edge = "stop",
+      },
+      mux = {
+        backend = 'smart-splits-backend-rex',
+      },
+    },
+    dependencies = {
+      {
+        'rawnly/smart-splits-backend-rex',
+        opts = {
+          -- bin = 'rex',     -- name or path of the rex executable
+          -- timeout = 2000,  -- ms to wait for a rex command
+        },
+      },
     },
     keys = {
       -- focus windows

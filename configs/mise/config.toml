@@ -131,6 +131,7 @@ idiomatic_version_file_enable_tools = ["bun", "node", "npm", "pnpm", "python", "
 "~/.config/mise" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/mise" }
 "~/.config/nvim" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/nvim" }
 "~/.config/prh" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/prh" }
+"~/.config/rex" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/rex" }
 "~/.config/rubocop" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/rubocop" }
 "~/.config/textlint" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/textlint" }
 "~/.config/tig" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/tig" }
