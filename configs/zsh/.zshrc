@@ -7,7 +7,7 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
 fi
 
 # mise
-eval "$(/opt/homebrew/bin/mise activate zsh)"
+eval "$(~/.local/bin/mise activate zsh)"
 
 # Customize to your needs...
 
