@@ -99,7 +99,6 @@ return require("lazy").setup({
     { import = "rc.plugins.linediff" },
     { import = "rc.plugins.todo-txt" },
     { import = "rc.plugins.vim-xcode-control" },
-    { import = "rc.plugins.memolist" },
     { import = "rc.plugins.rainbow_csv" },
     { import = "rc.plugins.ack" },
     { import = "rc.plugins.previm" },
@@ -116,9 +115,9 @@ return require("lazy").setup({
     { import = "rc.plugins.snacks" },
     { import = "rc.plugins.git" },
     { import = "rc.plugins.wezterm-types" },
-    { import = "rc.plugins.daily-notes" },
     { import = "rc.plugins.gitlinker" },
     { import = "rc.plugins.review" },
+    { import = "rc.plugins.obsidian" },
   },
 }, {
   rocks = {

@@ -3,7 +3,7 @@
 " Pandoc で docx に変換した時にリストのインデントが 4 でないと正しく階層化されない
 setlocal tabstop=4         " タブサイズ
 setlocal shiftwidth=4      " シフト移動幅
-setlocal conceallevel=0
+setlocal conceallevel=2
 
 " todoリストを簡単に入力する
 abbreviate tl - [ ]

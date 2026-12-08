@@ -82,29 +82,6 @@ return {
         end,
         desc = "Files changed in last commit",
       },
-      {
-        "<Space>m",
-        function()
-          require("telescope.builtin").find_files({
-            prompt_title = "Memo list",
-            cwd = vim.fn.expand("~/Documents/memolist/"),
-            find_command = { "rg", "--files", "--color", "never", "--glob", "*.md", "--sortr", "path" },
-          })
-        end,
-        desc = "Memo list",
-      },
-      {
-        "<Space>d",
-        function()
-          local ok, local_config = pcall(require, "rc.local")
-          local root = ok and local_config.daily_notes_root or vim.fn.stdpath("data") .. "/daily-notes"
-          require("telescope.builtin").find_files({
-            cwd = vim.fn.expand(root .. "/"),
-            find_command = { "rg", "--files", "--color", "never", "--sortr", "path" },
-          })
-        end,
-        desc = "Daily notes",
-      },
     },
     -- telescope-ui-select は `vim.ui.select` を差し替えるが、本体を遅延させると
     -- 初回の `vim.lsp.buf.code_action()` 等で素の選択UIが出てしまう。
