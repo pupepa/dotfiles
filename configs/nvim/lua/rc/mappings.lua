@@ -72,9 +72,6 @@ vim.keymap.set("i", "<C-e>", "<C-o>$")
 -- <C-f> is a prefix for tmux
 vim.keymap.set("i", "<C-f>", "<C-t>")
 
--- Commands
-vim.keymap.set("n", "<Leader>r", ":NumberToggle<CR>")
-
 -- ファイル名を表示
 vim.keymap.set("n", "<Leader>pp", ':let @+ = expand("%:p") | echo expand("%:p")<CR>')
 vim.keymap.set("n", "<Leader>pn", ':let @+ = expand("%:t") | echo expand("%:t")<CR>')
