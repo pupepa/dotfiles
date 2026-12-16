@@ -6,7 +6,8 @@ autoload -Uz _zinit
 zinit light zsh-users/zsh-autosuggestions
 zinit ice wait'!0'; zinit load zsh-users/zsh-completions
 zinit ice wait'!0'; zinit load zsh-users/zsh-syntax-highlighting
-zinit ice depth=1; zinit light romkatv/powerlevel10k
+zinit ice compile'(pure|async).zsh' pick'async.zsh' src'pure.zsh'
+zinit light sindresorhus/pure
 zinit light olets/zsh-abbr
 
 setopt promptsubst
