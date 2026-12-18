@@ -119,6 +119,8 @@ idiomatic_version_file_enable_tools = ["bun", "node", "npm", "pnpm", "python", "
 [dotfiles]
 "~/bin" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/bin" }
 "~/prh.yml" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/prh/prh.yml" }
+"~/.agents/skills/japanese-writing-rules" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/agents/skills/japanese-writing-rules" }
+"~/.claude/skills/japanese-writing-rules" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/agents/skills/japanese-writing-rules" }
 "~/.swift-format" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/swift-format/.swift-format" }
 "~/.textlintrc" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/textlint/.textlintrc" }
 "~/.vim" = { source = "~/ghq/github.com/pupepa/dotfiles/configs/vim" }
